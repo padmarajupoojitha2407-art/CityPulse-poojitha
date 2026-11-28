@@ -27,3 +27,4 @@ print(j, type(j))        # 5.0 <class 'float'>
 k = 9.99
 l = int(k)
 print(l, type(l))        # 9 <class 'int'>
+
