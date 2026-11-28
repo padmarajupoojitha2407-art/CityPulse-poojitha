@@ -95,3 +95,18 @@ print(x)       # 6
 
 x *= 4         # x = x * 4
 print(x)       # 24
+
+
+
+# Putting It All Together
+marks = 78
+is_passed = marks >= 40
+has_good_score = marks >= 75
+
+print(is_passed)                      # True
+print(has_good_score)                 # True
+print(is_passed and has_good_score)   # True
+
+bonus = 5
+marks += bonus
+print(f"Marks after bonus: {marks}")  # 83
