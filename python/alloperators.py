@@ -1,39 +1,41 @@
-# ---------- Arithmetic Operators ----------
-a = 10
-b = 3
+# Arithmetic Operators
+num1 = 17
+num2 = 4
 
 print("Arithmetic")
-print(a + b)   # 13
-print(a - b)   # 7
-print(a * b)   # 30
-print(a / b)   # 3.3333333333333335
-print(a // b)  # 3
-print(a % b)   # 1
-print(a ** b)  # 1000
+print(num1 + num2)   # 21
+print(num1 - num2)   # 13
+print(num1 * num2)   # 68
+print(num1 / num2)   # 4.25
+print(num1 // num2)  # 4
+print(num1 % num2)   # 1
+print(num1 ** num2)  # 83521
 
-# ---------- Comparison Operators ----------
+#  Comparison Operators
+p = 12
+q = 20
+
 print("\nComparison")
-print(5 == 5)  # True
-print(5 != 3)  # True
-print(7 > 4)   # True
-print(3 < 1)   # False
-print(5 >= 5)  # True
-print(4 <= 3)  # False
+print(p == q)   # False
+print(p != q)   # True
+print(p > q)    # False
+print(p < q)    # True
+print(p >= 12)  # True
+print(q <= 15)  # False
 
-# ---------- Logical Operators ----------
-age = 20
-has_id = True
-is_admin = False
-is_teacher = True
-is_banned = False
+# Logical Operators 
+marks = 75
+has_hall_ticket = True
+is_monitor = False
+is_class_rep = False
+is_absent = False
 
 print("\nLogical")
-print(age > 18 and has_id)      # True  (both are True)
-print(is_admin or is_teacher)   # True  (at least one is True)
-print(not is_banned)            # True  (False reversed)
+print(marks >= 40 and has_hall_ticket)  # True  (both are True)
+print(is_monitor or is_class_rep)       # False (both are False)
+print(not is_absent)                    # True  (False reversed)
 
-
-
+# rules for logical operators
 # Here are the truth tables, where 0 = False and 1 = True.
 
 # and: True only if both are True
@@ -82,19 +84,27 @@ print(not True)         # False
 print(not False)        # True
 
 
-# ---------- Assignment Operators ----------
+
+
+
+
+
+# Assignment Operators 
 print("\nAssignment")
-x = 5          # assign
-print(x)       # 5
+score = 10      # assign
+print(score)    # 10
 
-x += 3         # x = x + 3
-print(x)       # 8
+score += 5      # score = score + 5
+print(score)    # 15
 
-x -= 2         # x = x - 2
-print(x)       # 6
+score -= 3      # score = score - 3
+print(score)    # 12
 
-x *= 4         # x = x * 4
-print(x)       # 24
+score *= 3      # score = score * 3
+print(score)    # 36
+
+
+
 
 
 
