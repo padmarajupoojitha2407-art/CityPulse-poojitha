@@ -1,9 +1,8 @@
-#function - pass or fail
-def check_result(name, marks):
-    if marks >= 35:
-        print(name, "- Pass")
-    else:
-        print(name, "- Fail")
+#function 
+def area(length, width):
+    result = length * width
+    print("Area:", result)
 
-check_result("Kavya", 78)
-check_result("Arjun", 30)
+area(5, 3)
+area(10, 4)
+area(7, 2)
